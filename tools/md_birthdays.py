@@ -9,7 +9,7 @@ from pathlib import Path
 import sys
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPOSITORY_ROOT))
-sys.path.insert(1, str(REPOSITORY_ROOT.parent / "hal"))
+sys.path.insert(1, str(REPOSITORY_ROOT.parent / "hal_py"))
 import person
 import identity
 import life_events
