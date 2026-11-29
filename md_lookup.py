@@ -8,7 +8,7 @@ from argparse import ArgumentParser
 
 import sys
 
-sys.path.insert(1, '../hal/') 
+sys.path.insert(1, '../hal_py/') 
 import person
 import identity
 

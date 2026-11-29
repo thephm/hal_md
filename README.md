@@ -330,7 +330,7 @@ The [birthday calendar tool](tools/md_birthdays.py) prints a Markdown calendar f
 python md_birthdays.py --folder /path/to/People
 ```
 
-Run this command from `tools`, or invoke the script by its path from another directory. Keep the separate `hal` repository alongside `hal_md` (both under the same parent folder); the script locates its HAL modules relative to its own location, not the working directory.
+Run this command from `tools`, or invoke the script by its path from another directory. Keep the separate `hal_py` repository alongside `hal_md` (both under the same parent folder); the script locates its HAL modules relative to its own location, not the working directory.
 
 Use `--upcoming N` to list birthdays in the next N days, or `--max N` to limit the number of people processed.
 

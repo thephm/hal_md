@@ -11,7 +11,7 @@ import glob
 import re
 import yaml
 
-sys.path.insert(1, '../hal/')
+sys.path.insert(1, '../hal_py/')
 import person
 import identity
 import contact

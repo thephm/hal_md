@@ -10,7 +10,7 @@ from pathlib import Path
 
 import sys
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-HAL_ROOT = PROJECT_ROOT.parent / "hal"
+HAL_ROOT = PROJECT_ROOT.parent / "hal_py"
 sys.path.insert(1, str(HAL_ROOT))
 sys.path.insert(1, str(PROJECT_ROOT))
 import person
